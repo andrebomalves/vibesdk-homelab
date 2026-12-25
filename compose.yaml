@@ -1,0 +1,23 @@
+services:
+  vibesdk:
+    build: .
+    image: vibesdk-homelab:local
+    container_name: vibesdk-homelab
+    restart: unless-stopped
+    # exposed via cloudflared -> vibesdk.andrebom.com (behind Access, phase 5)
+    ports:
+      - "8567:5173"
+    environment:
+      - TZ=America/Sao_Paulo
+    volumes:
+      - /srv/fileserver/vibesdk-homelab/state/.wrangler:/app/.wrangler
+      - /homelabdata/vibesdk-homelab/.dev.vars:/app/.dev.vars:ro
+    networks:
+      - default
+      - router
+networks:
+  default:
+    name: vibesdk-homelab-net
+  router:
+    external: true
+    name: 9router_default

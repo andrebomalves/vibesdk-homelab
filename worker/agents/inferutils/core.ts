@@ -453,8 +453,15 @@ export async function getConfigurationForModel(
             case 'anthropic':
                 return {
                     baseURL: 'https://api.anthropic.com/v1/',
-                    apiKey: env.ANTHROPIC_API_KEY,
+                    apiKey: ***
                 };
+            case '9router': {
+                const { apiKey } = await getApiKey(modelConfig.provider, env, userId, runtimeOverrides, shouldUseUserKey, userApiToken);
+                return {
+                    baseURL: 'http://9router:20128/v1',
+                    apiKey
+                };
+            }
             default:
                 providerForcedOverride = modelConfig.provider as AIGatewayProviders;
                 break;

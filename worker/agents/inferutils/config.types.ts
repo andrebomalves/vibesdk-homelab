@@ -337,7 +337,52 @@ const MODELS_MASTER = {
             creditCost: 8, // $0.22
             contextSize: 262144, // 256K Context
         },
-    }
+    },
+    // --- 9Router (homelab) ---
+    NINEROUTER_CLAUDE_SONNET: {
+        id: 'cmc/claude-sonnet-5-6',
+        config: {
+            name: '9Router Claude Sonnet',
+            size: ModelSize.REGULAR,
+            provider: '9router',
+            creditCost: 12,
+            contextSize: 200000,
+            directOverride: true,
+        }
+    },
+    NINEROUTER_CLAUDE_HAIKU: {
+        id: 'cmc/claude-haiku-5-5',
+        config: {
+            name: '9Router Claude Haiku',
+            size: ModelSize.LITE,
+            provider: '9router',
+            creditCost: 1,
+            contextSize: 200000,
+            directOverride: true,
+        }
+    },
+    NINEROUTER_DEEPSEEK_FLASH: {
+        id: 'cmc/deepseek/deepseek-v4.1-flash',
+        config: {
+            name: '9Router DeepSeek Flash',
+            size: ModelSize.REGULAR,
+            provider: '9router',
+            creditCost: 1,
+            contextSize: 200000,
+            directOverride: true,
+        }
+    },
+    NINEROUTER_MUSE_EMBER: {
+        id: 'ocg/muse-ember-1.1',
+        config: {
+            name: '9Router Muse Ember 1.1',
+            size: ModelSize.REGULAR,
+            provider: '9router',
+            creditCost: 5,
+            contextSize: 1048576,
+            directOverride: true,
+        }
+    },
 } as const;
 
 /**

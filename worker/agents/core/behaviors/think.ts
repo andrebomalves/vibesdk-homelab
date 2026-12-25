@@ -248,9 +248,12 @@ export class ThinkCodingBehavior
 			CLOUDFLARE_API_TOKEN?: string;
 		};
 		const gatewayToken = tokenEnv.CLOUDFLARE_AI_GATEWAY_TOKEN || tokenEnv.CLOUDFLARE_API_TOKEN;
-		const usesStoredKeys = !conf.defaultHeaders?.['cf-aig-authorization'];
+		// homelab: directOverride providers (9router) carry their own API key and
+		// no Cloudflare gateway token — keep the provider Authorization header.
+		const isDirectProvider = aiModelConfig.directOverride === true;
+		const usesStoredKeys = !isDirectProvider && !conf.defaultHeaders?.['cf-aig-authorization'];
 		const headers: Record<string, string> = { ...(conf.defaultHeaders ?? {}) };
-		if (gatewayToken && !headers['cf-aig-authorization']) {
+		if (!isDirectProvider && gatewayToken && !headers['cf-aig-authorization']) {
 			headers['cf-aig-authorization'] = `Bearer ${gatewayToken}`;
 		}
 

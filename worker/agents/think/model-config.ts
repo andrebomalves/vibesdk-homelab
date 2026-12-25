@@ -1,11 +1,12 @@
 import { ModelSize, type AIModelConfig } from '../inferutils/config.types';
 
-export const THINK_MODEL_ID = 'google-ai-studio/gemini-3.6-flash';
+export const THINK_MODEL_ID = 'ocg/muse-ember-1.1';
 
 export const THINK_MODEL_CONFIG: AIModelConfig = {
-	name: 'Gemini 3.6 Flash',
+	name: '9Router Muse Ember 1.1',
 	size: ModelSize.REGULAR,
-	provider: 'google-ai-studio',
-	creditCost: 2,
+	provider: '9router',
+	creditCost: 5,
 	contextSize: 1_048_576,
+	directOverride: true,
 };

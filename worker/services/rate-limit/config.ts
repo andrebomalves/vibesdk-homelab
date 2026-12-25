@@ -80,10 +80,11 @@ export const DEFAULT_RATE_LIMIT_SETTINGS: RateLimitSettings = {
 		bindingName: 'AUTH_RATE_LIMITER',
 	},
 	appCreation: {
+		// homelab: local test instance — effectively unlimited app creation
+		// (upstream default is 3/day, which blocks iterative testing).
 		enabled: true,
 		store: RateLimitStore.DURABLE_OBJECT,
-		limit: 3,
-		dailyLimit: 3,
+		limit: 10000,
 		period: 24 * 60 * 60, // 24 hours
 	},
 	llmCalls: {

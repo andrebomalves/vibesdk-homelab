@@ -453,7 +453,7 @@ export async function getConfigurationForModel(
             case 'anthropic':
                 return {
                     baseURL: 'https://api.anthropic.com/v1/',
-                    apiKey: ***
+                    apiKey: env.ANTHROPIC_API_KEY
                 };
             case '9router': {
                 const { apiKey } = await getApiKey(modelConfig.provider, env, userId, runtimeOverrides, shouldUseUserKey, userApiToken);

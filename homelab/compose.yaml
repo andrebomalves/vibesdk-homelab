@@ -1,6 +1,8 @@
 services:
   vibesdk:
-    build: .
+    build:
+      context: ../
+      dockerfile: Dockerfile
     image: vibesdk-homelab:local
     container_name: vibesdk-homelab
     restart: unless-stopped

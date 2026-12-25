@@ -1,6 +1,14 @@
 FROM oven/bun:1.5-debian
 
-RUN apt-get update && apt-get install -y --no-install-recommends git ca-certificates curl && rm -rf /var/lib/apt/lists/*
+# Real Node 22: oven/bun ships only a bun-based `node` shim; Miniflare's
+# undici Pool loses close()/destroy() under Bun's module resolution, which
+# crashes vite dev startup. Install Node so `node` resolves to a real runtime.
+RUN apt-get update && apt-get install -y --no-install-recommends git ca-certificates curl gnupg && \
+    mkdir -p /etc/apt/keyrings && \
+    curl -fsSL https://deb.nodesource.com/gpgkey/nodesource-repo.gpg.key | gpg --dearmor -o /etc/apt/keyrings/nodesource.gpg && \
+    echo "deb [signed-by=/etc/apt/keyrings/nodesource.gpg] https://deb.nodesource.com/node_22.x nodistro main" > /etc/apt/sources.list.d/nodesource.list && \
+    apt-get update && apt-get install -y --no-install-recommends nodejs && \
+    rm -rf /var/lib/apt/lists/* /usr/local/bun-node-fallback-bin/node
 
 WORKDIR /app
 COPY . .

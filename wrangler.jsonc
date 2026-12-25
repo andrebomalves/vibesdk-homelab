@@ -20,6 +20,11 @@
 	// apps' env.DB binding.
 	"compatibility_date": "2026-05-23",
 	"compatibility_flags": ["nodejs_compat"],
+	// homelab: local dev runs inside a container without a Docker daemon;
+	// skip building the SandboxDockerfile preview image (SpaceDO path covers previews).
+	"dev": {
+		"enable_containers": false
+	},
 	// Preserve dashboard-managed vars on deploy so dashboard-only settings
 	// (e.g. ENABLE_ARTIFACTS and ENABLE_READ_REPLICAS) are not deleted by `wrangler deploy`.
 	"keep_vars": true,

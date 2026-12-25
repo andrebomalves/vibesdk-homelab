@@ -80,12 +80,10 @@
 	"browser": {
 		"binding": "BROWSER"
 	},
-    "dispatch_namespaces": [
-        {
-            "binding": "DISPATCHER",
-            "namespace": "vibesdk-default-namespace"
-        }
-    ],
+    // homelab: dispatch_namespaces removed for local dev — Miniflare crashes
+    // assembling a local dispatcher (runtimeDispatcher.close is not a function).
+    // worker/utils/dispatcherUtils.ts already treats a missing DISPATCHER as
+    // unavailable, so previews fall back to the SpaceDO path.
     "artifacts": [
         {
             "binding": "ARTIFACTS",

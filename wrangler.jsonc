@@ -75,18 +75,15 @@
 	 * https://developers.cloudflare.com/workers/runtime-apis/bindings/
 	 */
 	"ai": {
-		"binding": "AI",
-        "remote": true
+		"binding": "AI"
 	},
 	"browser": {
-		"binding": "BROWSER",
-		"remote": true
+		"binding": "BROWSER"
 	},
     "dispatch_namespaces": [
         {
             "binding": "DISPATCHER",
-            "namespace": "vibesdk-default-namespace",
-            "remote": true
+            "namespace": "vibesdk-default-namespace"
         }
     ],
     "artifacts": [

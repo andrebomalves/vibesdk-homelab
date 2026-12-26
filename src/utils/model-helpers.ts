@@ -29,7 +29,7 @@ export function getProviderInfo(modelValue?: string): ProviderInfo {
 		return { name: 'OpenAI', color: 'bg-green-100 text-green-800 dark:bg-green-900/20 dark:text-green-400' };
 	}
 	if (modelValue.includes('anthropic/') || modelValue.includes('claude')) {
-		return { name: 'Anthropic', color: 'bg-orange-100 text-orange-800 dark:bg-orange-900/20 dark:text-orange-400' };
+		return { name: 'Anthropic', color: 'bg-indigo-100 text-indigo-800 dark:bg-indigo-900/20 dark:text-indigo-400' };
 	}
 	if (modelValue.includes('google-ai-studio/') || modelValue.includes('gemini')) {
 		return { name: 'Google', color: 'bg-blue-100 text-blue-800 dark:bg-blue-900/20 dark:text-blue-400' };

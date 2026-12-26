@@ -551,7 +551,7 @@ function DebugPanelCore({ messages, onClear, chatSessionId }: DebugPanelProps) {
               {filteredMessages.length}/{messages.length}
             </span>
             {bookmarkedMessages.size > 0 && (
-              <span className="bg-amber-100 text-amber-700 text-xs px-2 py-1 rounded-full flex items-center gap-1">
+              <span className="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded-full flex items-center gap-1">
                 <Bookmark className="w-3 h-3" />
                 {bookmarkedMessages.size}
               </span>
@@ -736,12 +736,12 @@ function DebugPanelCore({ messages, onClear, chatSessionId }: DebugPanelProps) {
                       <div className="text-lg font-bold text-purple-600">{analyticsData.wsMessages} messages</div>
                       <div className="text-sm text-purple-700">Last 24h: {analyticsData.last24h} messages</div>
                     </div>
-                    <div className="bg-amber-50 p-4 rounded-lg">
-                      <h4 className="font-medium text-amber-800 mb-2">Performance Score</h4>
-                      <div className="text-2xl font-bold text-amber-600">
+                    <div className="bg-blue-50 p-4 rounded-lg">
+                      <h4 className="font-medium text-blue-800 mb-2">Performance Score</h4>
+                      <div className="text-2xl font-bold text-blue-600">
                         {analyticsData.errorRate === '0' ? '100' : (100 - parseFloat(analyticsData.errorRate)).toFixed(0)}%
                       </div>
-                      <div className="text-sm text-amber-700">System Health</div>
+                      <div className="text-sm text-blue-700">System Health</div>
                     </div>
                   </div>
 
@@ -870,20 +870,20 @@ function DebugPanelCore({ messages, onClear, chatSessionId }: DebugPanelProps) {
               )}
 
               {bookmarkedMessages.size > 0 && (
-                <div className="bg-amber-50 p-4 rounded-lg">
-                  <h4 className="font-medium text-amber-800 mb-3 flex items-center gap-2">
+                <div className="bg-blue-50 p-4 rounded-lg">
+                  <h4 className="font-medium text-blue-800 mb-3 flex items-center gap-2">
                     <Bookmark className="w-4 h-4" />
                     Bookmarked Messages
                   </h4>
                   <div className="space-y-2">
                     {messages.filter(m => bookmarkedMessages.has(m.id)).slice(0, 5).map(msg => (
-                      <div key={msg.id} className="text-sm text-amber-700 truncate">
+                      <div key={msg.id} className="text-sm text-blue-700 truncate">
                         <Clock className="w-3 h-3 inline mr-1" />
                         {new Date(msg.timestamp).toLocaleTimeString()}: {msg.message}
                       </div>
                     ))}
                     {bookmarkedMessages.size > 5 && (
-                      <div className="text-xs text-amber-600">+{bookmarkedMessages.size - 5} more...</div>
+                      <div className="text-xs text-blue-600">+{bookmarkedMessages.size - 5} more...</div>
                     )}
                   </div>
                 </div>
@@ -929,7 +929,7 @@ function DebugPanelCore({ messages, onClear, chatSessionId }: DebugPanelProps) {
                         return (
                           <div key={event.id} className="relative flex items-start">
                             {/* Timeline marker */}
-                            <div className={`relative z-10 flex items-center justify-center w-8 h-8 rounded-full border-2 ${lane.color} ${event.isBookmarked ? 'ring-2 ring-amber-400' : ''}`}>
+                            <div className={`relative z-10 flex items-center justify-center w-8 h-8 rounded-full border-2 ${lane.color} ${event.isBookmarked ? 'ring-2 ring-blue-400' : ''}`}>
                               {event.type === 'error' ? (
                                 <div className="w-3 h-3 bg-red-500 rounded-full"></div>
                               ) : event.type === 'warning' ? (
@@ -954,7 +954,7 @@ function DebugPanelCore({ messages, onClear, chatSessionId }: DebugPanelProps) {
                                     </span>
                                   )}
                                   {event.isBookmarked && (
-                                    <Bookmark className="w-3 h-3 text-amber-500 fill-current" />
+                                    <Bookmark className="w-3 h-3 text-blue-500 fill-current" />
                                   )}
                                 </div>
                                 <div className="flex items-center gap-2 text-xs text-text-tertiary">
@@ -1012,15 +1012,15 @@ function DebugPanelCore({ messages, onClear, chatSessionId }: DebugPanelProps) {
                         : message.type === 'websocket'
                         ? 'border-purple-500 bg-purple-50 dark:bg-purple-900/20 dark:border-purple-400'
                         : 'border-blue-500 bg-blue-50 dark:bg-blue-900/20 dark:border-blue-400'
-                    } ${bookmarkedMessages.has(message.id) ? 'ring-2 ring-amber-300' : ''}`}
+                    } ${bookmarkedMessages.has(message.id) ? 'ring-2 ring-blue-300' : ''}`}
                   >
                     {/* Bookmark Button */}
                     <button
                       onClick={() => toggleBookmark(message.id)}
                       className={`absolute top-2 right-2 p-1 rounded transition-all ${
                         bookmarkedMessages.has(message.id)
-                          ? 'text-amber-500 hover:text-amber-600'
-                          : 'text-text-tertiary hover:text-amber-500'
+                          ? 'text-blue-500 hover:text-blue-600'
+                          : 'text-text-tertiary hover:text-blue-500'
                       }`}
                       title={bookmarkedMessages.has(message.id) ? 'Remove bookmark' : 'Add bookmark'}
                     >

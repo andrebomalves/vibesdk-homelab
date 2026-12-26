@@ -61,7 +61,7 @@ const STATS = [
 		key: 'totalLikesReceived' as const,
 		label: 'Total likes',
 		icon: Star,
-		iconClass: 'text-amber-500',
+		iconClass: 'text-blue-500',
 	},
 ] as const;
 
@@ -517,7 +517,7 @@ export default function Profile() {
 													key={index}
 													className="flex items-start gap-3 rounded-lg px-3 py-3 ring ring-kumo-hairline"
 												>
-													<span className="flex size-10 shrink-0 items-center justify-center rounded-lg bg-amber-500/10 text-amber-600 dark:text-amber-400">
+													<span className="flex size-10 shrink-0 items-center justify-center rounded-lg bg-blue-500/10 text-blue-600 dark:text-blue-400">
 														<Trophy
 															className="size-5"
 															weight="duotone"

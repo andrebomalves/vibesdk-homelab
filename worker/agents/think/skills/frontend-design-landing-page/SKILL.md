@@ -16,7 +16,7 @@ This skill captures a specific landing-page register: warm cream backgrounds (NO
 ## Quick Reference (TL;DR)
 
 ```
-Brand Accent:    #FF4801 (replace with your brand) / #FF7038 (hover)
+Brand Accent:    #00298e (replace with your brand) / #466ab5 (hover)
 Background:      #FFFBF5 (warm cream) / #121212 (dark mode)
 Text:            #521000 (warm brown) / #F0E3DE (dark mode)
 Border:          #EBD5C1 (cream-tinted)
@@ -46,7 +46,7 @@ This is a **landing-page** register, not a product-UI register. Buttons are pill
 
 - **Never use pure white** (`#FFFFFF`) for backgrounds — always warm cream (`#FFFBF5`)
 - **Never use pure black** (`#000000`) for text — always warm brown (`#521000`)
-- **Orange is the accent**, not the dominant color
+- **The brand blue is the accent**, not the dominant color
 - **Corner brackets** on cards are a signature decorative element
 - **Dot patterns** and **dashed lines** add visual texture
 
@@ -58,9 +58,9 @@ This is a **landing-page** register, not a product-UI register. Buttons are pill
 
 | Token | Hex | RGB | Usage |
 |-------|-----|-----|-------|
-| `--lp-accent` | `#FF4801` | `rgb(255, 72, 1)` | Primary accent, CTAs, links |
-| `--lp-accent-hover` | `#FF7038` | `rgb(255, 112, 56)` | Hover states |
-| `--lp-accent-light` | `rgba(255, 72, 1, 0.1)` | — | Badges, light backgrounds |
+| `--lp-accent` | `#00298e` | `rgb(0, 41, 142)` | Primary accent, CTAs, links |
+| `--lp-accent-hover` | `#466ab5` | `rgb(70, 106, 181)` | Hover states |
+| `--lp-accent-light` | `rgba(0, 41, 142, 0.1)` | — | Badges, light backgrounds |
 | `--lp-text` | `#521000` | `rgb(82, 16, 0)` | Primary text |
 | `--lp-text-muted` | `rgba(82, 16, 0, 0.6)` | — | Secondary text |
 | `--lp-text-subtle` | `rgba(82, 16, 0, 0.38)` | — | Tertiary text, placeholders |
@@ -75,8 +75,8 @@ This is a **landing-page** register, not a product-UI register. Buttons are pill
 
 | Token | Hex | Usage |
 |-------|-----|-------|
-| `--lp-accent` | `#F14602` | Primary accent |
-| `--lp-accent-hover` | `#FF6D33` | Hover states |
+| `--lp-accent` | `#00174e` | Primary accent |
+| `--lp-accent-hover` | `#466ab5` | Hover states |
 | `--lp-text` | `#F0E3DE` | Primary text |
 | `--lp-text-muted` | `rgba(255, 253, 251, 0.56)` | Secondary text |
 | `--lp-bg-100` | `#121212` | Primary background |
@@ -292,7 +292,7 @@ Used on hero sections and elevated cards for depth with inner glow.
   0 4px 6px -4px rgba(0, 0, 0, 0.1);
 
 /* Focus ring shadow */
---shadow-focus: 0 0 0 3px rgba(255, 72, 1, 0.2);
+--shadow-focus: 0 0 0 3px rgba(0, 41, 142, 0.2);
 ```
 
 ---
@@ -501,7 +501,7 @@ Place in `<head>` before any styles load:
 
 ```css
 :root {
-  --lp-accent: #FF4801;
+  --lp-accent: #00298e;
   --lp-text: #521000;
   --lp-text-muted: rgba(82, 16, 0, 0.6);
   --lp-bg-100: #FFFBF5;
@@ -510,7 +510,7 @@ Place in `<head>` before any styles load:
 }
 
 :root.dark, html.dark {
-  --lp-accent: #F14602;
+  --lp-accent: #00174e;
   --lp-text: #F0E3DE;
   --lp-text-muted: rgba(255, 253, 251, 0.56);
   --lp-bg-100: #121212;
@@ -553,7 +553,7 @@ mediaQuery.addEventListener('change', (e) => {
 /* Button focus */
 button:focus-visible {
   outline: none;
-  box-shadow: 0 0 0 3px rgba(255, 72, 1, 0.3);
+  box-shadow: 0 0 0 3px rgba(0, 41, 142, 0.3);
 }
 
 /* Input focus */
@@ -562,7 +562,7 @@ select:focus-visible,
 textarea:focus-visible {
   outline: none;
   border-color: var(--lp-accent);
-  box-shadow: 0 0 0 3px rgba(255, 72, 1, 0.1);
+  box-shadow: 0 0 0 3px rgba(0, 41, 142, 0.1);
 }
 ```
 
@@ -614,7 +614,7 @@ textarea:focus-visible {
 
 ```css
 ::selection {
-  background-color: rgba(255, 72, 1, 0.2);
+  background-color: rgba(0, 41, 142, 0.2);
   color: var(--lp-text);
 }
 ```
@@ -722,9 +722,9 @@ Signature decorative element for cards:
 
 | Variant | Background | Text | Border |
 |---------|------------|------|--------|
-| Primary | `#FFFBF5` | `#FF4801` | `#FFFBF5` |
-| Secondary | `#FF4801` | `#FFFBF5` | transparent |
-| Ghost | transparent | `#FF4801` | `#EBD5C1` |
+| Primary | `#FFFBF5` | `#00298e` | `#FFFBF5` |
+| Secondary | `#00298e` | `#FFFBF5` | transparent |
+| Ghost | transparent | `#00298e` | `#EBD5C1` |
 | Outline | transparent | `#521000` | `#EBD5C1` |
 
 ### Cards
@@ -740,7 +740,7 @@ Signature decorative element for cards:
 | State | Border | Shadow |
 |-------|--------|--------|
 | Default | `#EBD5C1` | none |
-| Focus | `#FF4801` | `0 0 0 3px rgba(255,72,1,0.1)` |
+| Focus | `#00298e` | `0 0 0 3px rgba(0,41,142,0.1)` |
 | Error | `#DC2626` | `0 0 0 3px rgba(220,38,38,0.1)` |
 | Disabled | `#EBD5C1` | none, opacity: 0.5 |
 
@@ -783,9 +783,9 @@ Copy this into your project's CSS:
 ```css
 :root {
   /* Colors - Primary */
-  --lp-accent: #FF4801;
-  --lp-accent-hover: #FF7038;
-  --lp-accent-light: rgba(255, 72, 1, 0.1);
+  --lp-accent: #00298e;
+  --lp-accent-hover: #466ab5;
+  --lp-accent-light: rgba(0, 41, 142, 0.1);
   
   /* Colors - Text */
   --lp-text: #521000;
@@ -815,7 +815,7 @@ Copy this into your project's CSS:
   --lp-media: #9616FF;
   
   /* Colors - Provider Comparisons */
-  --lp-aws: #FF9900;
+  --lp-aws: #232F3E;
   --lp-gcp: #4285F4;
   --lp-azure: #0078D4;
   
@@ -837,7 +837,7 @@ Copy this into your project's CSS:
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
   --shadow-card: 0 1px 3px rgba(82, 16, 0, 0.04), 0 4px 12px rgba(82, 16, 0, 0.02);
   --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
-  --shadow-focus: 0 0 0 3px rgba(255, 72, 1, 0.2);
+  --shadow-focus: 0 0 0 3px rgba(0, 41, 142, 0.2);
   
   /* Transitions */
   --ease-out: cubic-bezier(0, 0, 0.2, 1);
@@ -909,7 +909,7 @@ Component Internal Padding:
 ```css
 /* Core landing-page palette */
 :root {
-  --lp-accent: #ff4801;        /* Primary accent - EXACT */
+  --lp-accent: #00298e;        /* Primary accent - EXACT */
   --lp-text: #521000;          /* Primary text - warm brown */
   --lp-bg-page: #fffbf5;       /* Page background - warm cream */
   --lp-border: #EBD5C1;        /* Border color */
@@ -948,7 +948,7 @@ Component Internal Padding:
 --tw-shadow: 0 4px 6px -1px rgb(0 0 0 / .1), 0 2px 4px -2px rgb(0 0 0 / .1);
 
 /* Focus Shadow */
-box-shadow: 0 0 0 3px rgba(255, 72, 1, 0.1);
+box-shadow: 0 0 0 3px rgba(0, 41, 142, 0.1);
 
 /* NO backdrop-filter: blur() usage */
 /* NO heavy drop shadows */
@@ -1045,7 +1045,7 @@ button:active {
 
 input:focus {
   border-color: var(--lp-accent);
-  box-shadow: 0 0 0 3px rgba(255, 72, 1, 0.1);
+  box-shadow: 0 0 0 3px rgba(0, 41, 142, 0.1);
 }
 ```
 
@@ -1176,9 +1176,9 @@ module.exports = {
     extend: {
       colors: {
         'cf': {
-          'orange': '#FF4801',
-          'orange-hover': '#FF7038',
-          'orange-light': 'rgba(255, 72, 1, 0.06)',
+          'brand': '#00298e',
+          'brand-hover': '#466ab5',
+          'brand-light-soft': 'rgba(0, 41, 142, 0.06)',
           'text': '#521000',
           'text-muted': 'rgba(82, 16, 0, 0.7)',
           'text-subtle': 'rgba(82, 16, 0, 0.4)',
@@ -1189,7 +1189,7 @@ module.exports = {
           'border': '#EBD5C1',
           'border-light': 'rgba(235, 213, 193, 0.5)',
         },
-        'aws-orange': '#FF9900',
+        'aws-navy': '#232F3E',
         'gcp-blue': '#4285F4',
       },
       fontFamily: {
@@ -1235,7 +1235,7 @@ module.exports = {
         },
       },
       boxShadow: {
-        'focus': '0 0 0 3px rgba(255, 72, 1, 0.1)',
+        'focus': '0 0 0 3px rgba(0, 41, 142, 0.1)',
         'card': '0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -2px rgba(0,0,0,0.1)',
       },
       maxWidth: {
@@ -1254,9 +1254,9 @@ module.exports = {
 :root {
   /* === COLORS === */
   /* Primary */
-  --lp-accent: #FF4801;
-  --lp-accent-hover: #FF7038;
-  --lp-accent-light: rgba(255, 72, 1, 0.06);
+  --lp-accent: #00298e;
+  --lp-accent-hover: #466ab5;
+  --lp-accent-light: rgba(0, 41, 142, 0.06);
   
   /* Text */
   --lp-text: #521000;
@@ -1280,7 +1280,7 @@ module.exports = {
   --lp-error: #DC2626;
   
   /* Provider Colors */
-  --aws-orange: #FF9900;
+  --aws-navy: #232F3E;
   --gcp-blue: #4285F4;
   
   /* === TYPOGRAPHY === */
@@ -1297,7 +1297,7 @@ module.exports = {
   --radius-full: 9999px;
   
   /* === SHADOWS === */
-  --shadow-focus: 0 0 0 3px rgba(255, 72, 1, 0.1);
+  --shadow-focus: 0 0 0 3px rgba(0, 41, 142, 0.1);
   --shadow-card: 0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -2px rgba(0,0,0,0.1);
   --shadow-lg: 0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -4px rgba(0,0,0,0.1);
   
@@ -1322,7 +1322,7 @@ module.exports = {
 
 /* Dark Mode */
 :root.dark {
-  --lp-accent: #F14602;
+  --lp-accent: #00174e;
   --lp-text: #F0E3DE;
   --lp-text-muted: rgba(255, 253, 251, 0.56);
   --lp-bg-page: #0D0D0D;
@@ -1541,12 +1541,12 @@ function Page() {
 
 ## BTN-PRIMARY
 
-Primary CTA button - cream background, orange text, fully rounded.
+Primary CTA button - cream background, brand blue text, fully rounded.
 
 ### React + Tailwind
 
 ```jsx
-<button className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full font-medium bg-[#FFFBF5] text-[#FF4801] border border-[#FFFBF5] transition-all duration-150 ease-out hover:bg-transparent hover:border-[#FF4801] active:scale-[0.98] active:translate-y-[1px] focus:outline-none focus:ring-2 focus:ring-[#FF4801]/30 disabled:opacity-50 disabled:cursor-not-allowed">
+<button className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full font-medium bg-[#FFFBF5] text-[#00298e] border border-[#FFFBF5] transition-all duration-150 ease-out hover:bg-transparent hover:border-[#00298e] active:scale-[0.98] active:translate-y-[1px] focus:outline-none focus:ring-2 focus:ring-[#00298e]/30 disabled:opacity-50 disabled:cursor-not-allowed">
   Get started
 </button>
 ```
@@ -1565,11 +1565,11 @@ Primary CTA button - cream background, orange text, fully rounded.
   font-weight: 500;
   font-size: 16px;
   background: #FFFBF5;
-  color: #FF4801;
+  color: #00298e;
   border: 1px solid #FFFBF5;
   cursor: pointer;
   transition: all 0.15s ease;
-" onmouseover="this.style.background='transparent'; this.style.borderColor='#FF4801';" onmouseout="this.style.background='#FFFBF5'; this.style.borderColor='#FFFBF5';">
+" onmouseover="this.style.background='transparent'; this.style.borderColor='#00298e';" onmouseout="this.style.background='#FFFBF5'; this.style.borderColor='#FFFBF5';">
   Get started
 </button>
 ```
@@ -1578,12 +1578,12 @@ Primary CTA button - cream background, orange text, fully rounded.
 
 ## BTN-SECONDARY
 
-Secondary button - orange background, white text.
+Secondary button - brand blue background, white text.
 
 ### React + Tailwind
 
 ```jsx
-<button className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full font-medium bg-[#FF4801] text-white border border-transparent transition-all duration-150 ease-out hover:opacity-95 hover:border-dashed hover:border-white/50 active:scale-[0.98] active:translate-y-[1px] focus:outline-none focus:ring-2 focus:ring-[#FF4801]/30 disabled:opacity-50 disabled:cursor-not-allowed">
+<button className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full font-medium bg-[#00298e] text-white border border-transparent transition-all duration-150 ease-out hover:opacity-95 hover:border-dashed hover:border-white/50 active:scale-[0.98] active:translate-y-[1px] focus:outline-none focus:ring-2 focus:ring-[#00298e]/30 disabled:opacity-50 disabled:cursor-not-allowed">
   Learn more
 </button>
 ```
@@ -1601,7 +1601,7 @@ Secondary button - orange background, white text.
   font-family: 'Inter', sans-serif;
   font-weight: 500;
   font-size: 16px;
-  background: #FF4801;
+  background: #00298e;
   color: white;
   border: 1px solid transparent;
   cursor: pointer;
@@ -1620,7 +1620,7 @@ Ghost button - transparent with border, for secondary actions.
 ### React + Tailwind
 
 ```jsx
-<button className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full font-medium bg-transparent text-[#FF4801] border border-[#EBD5C1] transition-all duration-150 ease-out hover:border-dashed hover:border-[#FF4801] hover:text-[#521000] active:scale-[0.98] focus:outline-none focus:ring-2 focus:ring-[#FF4801]/20 disabled:opacity-50 disabled:cursor-not-allowed">
+<button className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full font-medium bg-transparent text-[#00298e] border border-[#EBD5C1] transition-all duration-150 ease-out hover:border-dashed hover:border-[#00298e] hover:text-[#521000] active:scale-[0.98] focus:outline-none focus:ring-2 focus:ring-[#00298e]/20 disabled:opacity-50 disabled:cursor-not-allowed">
   View docs
 </button>
 ```
@@ -1639,11 +1639,11 @@ Ghost button - transparent with border, for secondary actions.
   font-weight: 500;
   font-size: 16px;
   background: transparent;
-  color: #FF4801;
+  color: #00298e;
   border: 1px solid #EBD5C1;
   cursor: pointer;
   transition: all 0.15s ease;
-" onmouseover="this.style.borderStyle='dashed'; this.style.borderColor='#FF4801';" onmouseout="this.style.borderStyle='solid'; this.style.borderColor='#EBD5C1';">
+" onmouseover="this.style.borderStyle='dashed'; this.style.borderColor='#00298e';" onmouseout="this.style.borderStyle='solid'; this.style.borderColor='#EBD5C1';">
   View docs
 </button>
 ```
@@ -1695,7 +1695,7 @@ Icon-only button with tooltip.
 
 ```jsx
 <button 
-  className="inline-flex items-center justify-center w-10 h-10 rounded-full bg-[#FFFDFB] text-[#521000] border border-[#EBD5C1] transition-all duration-150 ease-out hover:bg-[#FEF7ED] hover:text-[#FF4801] hover:border-[#FF4801] active:scale-[0.95] focus:outline-none focus:ring-2 focus:ring-[#FF4801]/20"
+  className="inline-flex items-center justify-center w-10 h-10 rounded-full bg-[#FFFDFB] text-[#521000] border border-[#EBD5C1] transition-all duration-150 ease-out hover:bg-[#FEF7ED] hover:text-[#00298e] hover:border-[#00298e] active:scale-[0.95] focus:outline-none focus:ring-2 focus:ring-[#00298e]/20"
   aria-label="Settings"
   title="Settings"
 >
@@ -1738,7 +1738,7 @@ Link styled as text with arrow.
 ### React + Tailwind
 
 ```jsx
-<a href="#" className="inline-flex items-center gap-1 font-medium text-[#FF4801] hover:underline hover:underline-offset-4 transition-all duration-150">
+<a href="#" className="inline-flex items-center gap-1 font-medium text-[#00298e] hover:underline hover:underline-offset-4 transition-all duration-150">
   View documentation
   <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
     <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
@@ -1755,7 +1755,7 @@ Link styled as text with arrow.
   gap: 4px;
   font-family: 'Inter', sans-serif;
   font-weight: 500;
-  color: #FF4801;
+  color: #00298e;
   text-decoration: none;
   transition: all 0.15s ease;
 ">
@@ -1777,7 +1777,7 @@ Button with loading spinner state.
 ```jsx
 <button 
   disabled
-  className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full font-medium bg-[#FF4801] text-white border border-transparent transition-all duration-150 disabled:opacity-70 disabled:cursor-not-allowed"
+  className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full font-medium bg-[#00298e] text-white border border-transparent transition-all duration-150 disabled:opacity-70 disabled:cursor-not-allowed"
 >
   <svg className="animate-spin h-4 w-4" fill="none" viewBox="0 0 24 24">
     <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" />
@@ -1800,7 +1800,7 @@ Button with loading spinner state.
   font-family: 'Inter', sans-serif;
   font-weight: 500;
   font-size: 16px;
-  background: #FF4801;
+  background: #00298e;
   color: white;
   border: none;
   opacity: 0.7;
@@ -1882,8 +1882,8 @@ Feature card with icon, title, and description.
   <div className="absolute -bottom-1 -right-1 w-2 h-2 border border-[#EBD5C1] rounded-[1.5px] bg-[#FFFBF5]" />
   
   {/* Icon */}
-  <div className="w-10 h-10 rounded-lg bg-[#FF4801]/10 flex items-center justify-center mb-4">
-    <svg className="w-5 h-5 text-[#FF4801]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+  <div className="w-10 h-10 rounded-lg bg-[#00298e]/10 flex items-center justify-center mb-4">
+    <svg className="w-5 h-5 text-[#00298e]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
       <path strokeLinecap="round" strokeLinejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" />
     </svg>
   </div>
@@ -1912,8 +1912,8 @@ Feature card with icon, title, and description.
   <div style="position: absolute; bottom: -4px; right: -4px; width: 8px; height: 8px; border: 1px solid #EBD5C1; border-radius: 1.5px; background: #FFFBF5;"></div>
   
   <!-- Icon -->
-  <div style="width: 40px; height: 40px; border-radius: 8px; background: rgba(255,72,1,0.1); display: flex; align-items: center; justify-content: center; margin-bottom: 16px;">
-    <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="#FF4801" stroke-width="1.5">
+  <div style="width: 40px; height: 40px; border-radius: 8px; background: rgba(0,41,142,0.1); display: flex; align-items: center; justify-content: center; margin-bottom: 16px;">
+    <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="#00298e" stroke-width="1.5">
       <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" />
     </svg>
   </div>
@@ -1941,7 +1941,7 @@ Statistics card with large number and label.
   <div className="absolute -bottom-1 -left-1 w-2 h-2 border border-[#EBD5C1] rounded-[1.5px] bg-[#FFFBF5]" />
   <div className="absolute -bottom-1 -right-1 w-2 h-2 border border-[#EBD5C1] rounded-[1.5px] bg-[#FFFBF5]" />
   
-  <div className="text-3xl font-medium text-[#FF4801] tracking-tight">$0.015</div>
+  <div className="text-3xl font-medium text-[#00298e] tracking-tight">$0.015</div>
   <div className="text-xs font-mono text-[#521000]/60 uppercase tracking-wider mt-2">per GB / month</div>
 </div>
 ```
@@ -1962,7 +1962,7 @@ Statistics card with large number and label.
   <div style="position: absolute; bottom: -4px; left: -4px; width: 8px; height: 8px; border: 1px solid #EBD5C1; border-radius: 1.5px; background: #FFFBF5;"></div>
   <div style="position: absolute; bottom: -4px; right: -4px; width: 8px; height: 8px; border: 1px solid #EBD5C1; border-radius: 1.5px; background: #FFFBF5;"></div>
   
-  <div style="font-family: 'Inter', sans-serif; font-size: 30px; font-weight: 500; color: #FF4801; letter-spacing: -0.02em;">$0.015</div>
+  <div style="font-family: 'Inter', sans-serif; font-size: 30px; font-weight: 500; color: #00298e; letter-spacing: -0.02em;">$0.015</div>
   <div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: rgba(82,16,0,0.6); text-transform: uppercase; letter-spacing: 0.05em; margin-top: 8px;">per GB / month</div>
 </div>
 ```
@@ -1997,26 +1997,26 @@ Pricing tier card with features list.
   <div className="p-6">
     <ul className="space-y-3">
       <li className="flex items-start gap-3 text-sm text-[#521000]">
-        <svg className="w-5 h-5 text-[#FF4801] shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+        <svg className="w-5 h-5 text-[#00298e] shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
           <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
         </svg>
         100 GB storage included
       </li>
       <li className="flex items-start gap-3 text-sm text-[#521000]">
-        <svg className="w-5 h-5 text-[#FF4801] shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+        <svg className="w-5 h-5 text-[#00298e] shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
           <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
         </svg>
         10 million requests/month
       </li>
       <li className="flex items-start gap-3 text-sm text-[#521000]">
-        <svg className="w-5 h-5 text-[#FF4801] shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+        <svg className="w-5 h-5 text-[#00298e] shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
           <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
         </svg>
         Zero egress fees
       </li>
     </ul>
     
-    <button className="w-full mt-6 px-4 py-3 rounded-full font-medium bg-[#FF4801] text-white transition-all duration-150 hover:opacity-95">
+    <button className="w-full mt-6 px-4 py-3 rounded-full font-medium bg-[#00298e] text-white transition-all duration-150 hover:opacity-95">
       Get started
     </button>
   </div>
@@ -2052,19 +2052,19 @@ Pricing tier card with features list.
   <div style="padding: 24px;">
     <ul style="list-style: none; margin: 0; padding: 0;">
       <li style="display: flex; align-items: flex-start; gap: 12px; font-family: 'Inter', sans-serif; font-size: 14px; color: #521000; margin-bottom: 12px;">
-        <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="#FF4801" stroke-width="2" style="flex-shrink: 0; margin-top: 2px;">
+        <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="#00298e" stroke-width="2" style="flex-shrink: 0; margin-top: 2px;">
           <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
         </svg>
         100 GB storage included
       </li>
       <li style="display: flex; align-items: flex-start; gap: 12px; font-family: 'Inter', sans-serif; font-size: 14px; color: #521000; margin-bottom: 12px;">
-        <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="#FF4801" stroke-width="2" style="flex-shrink: 0; margin-top: 2px;">
+        <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="#00298e" stroke-width="2" style="flex-shrink: 0; margin-top: 2px;">
           <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
         </svg>
         10 million requests/month
       </li>
       <li style="display: flex; align-items: flex-start; gap: 12px; font-family: 'Inter', sans-serif; font-size: 14px; color: #521000;">
-        <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="#FF4801" stroke-width="2" style="flex-shrink: 0; margin-top: 2px;">
+        <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="#00298e" stroke-width="2" style="flex-shrink: 0; margin-top: 2px;">
           <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
         </svg>
         Zero egress fees
@@ -2079,7 +2079,7 @@ Pricing tier card with features list.
       font-family: 'Inter', sans-serif;
       font-weight: 500;
       font-size: 16px;
-      background: #FF4801;
+      background: #00298e;
       color: white;
       border: none;
       cursor: pointer;
@@ -2101,7 +2101,7 @@ Side-by-side comparison row with progress bar — useful for "us vs. them" featu
 <div className="relative bg-[#FFFDFB] border border-[#EBD5C1] p-4">
   <div className="flex items-center justify-between mb-3">
     <div className="flex items-center gap-3">
-      <div className="h-6 w-6 rounded bg-[#FF4801]/10 grid place-items-center text-[#FF4801] text-xs font-semibold">
+      <div className="h-6 w-6 rounded bg-[#00298e]/10 grid place-items-center text-[#00298e] text-xs font-semibold">
         Y
       </div>
       <span className="font-medium text-[#521000]">Your product</span>
@@ -2115,7 +2115,7 @@ Side-by-side comparison row with progress bar — useful for "us vs. them" featu
   {/* Progress bar — proportional value shown */}
   <div className="h-3 bg-[#EBD5C1]/30 rounded-full overflow-hidden">
     <div
-      className="h-full bg-[#FF4801] rounded-full transition-all duration-500 ease-out"
+      className="h-full bg-[#00298e] rounded-full transition-all duration-500 ease-out"
       style={{ width: '15%' }}
     />
   </div>
@@ -2133,7 +2133,7 @@ Side-by-side comparison row with progress bar — useful for "us vs. them" featu
 ">
   <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px;">
     <div style="display: flex; align-items: center; gap: 12px;">
-      <div style="height: 24px; width: 24px; border-radius: 4px; background: rgba(255,72,1,0.1); display: grid; place-items: center; color: #FF4801; font-size: 12px; font-weight: 600;">Y</div>
+      <div style="height: 24px; width: 24px; border-radius: 4px; background: rgba(0,41,142,0.1); display: grid; place-items: center; color: #00298e; font-size: 12px; font-weight: 600;">Y</div>
       <span style="font-family: 'Inter', sans-serif; font-weight: 500; color: #521000;">Your product</span>
     </div>
     <div style="text-align: right;">
@@ -2144,7 +2144,7 @@ Side-by-side comparison row with progress bar — useful for "us vs. them" featu
 
   <!-- Progress bar -->
   <div style="height: 12px; background: rgba(235,213,193,0.3); border-radius: 9999px; overflow: hidden;">
-    <div style="height: 100%; width: 15%; background: #FF4801; border-radius: 9999px; transition: width 0.5s ease-out;"></div>
+    <div style="height: 100%; width: 15%; background: #00298e; border-radius: 9999px; transition: width 0.5s ease-out;"></div>
   </div>
 </div>
 ```
@@ -2160,7 +2160,7 @@ Use case preset card for calculators.
 ```jsx
 <button 
   type="button"
-  className="flex flex-col items-center p-4 border border-[#EBD5C1] bg-[#FFFDFB] transition-all text-center hover:border-dashed hover:border-[#FF4801] focus:outline-none focus:ring-2 focus:ring-[#FF4801]/20"
+  className="flex flex-col items-center p-4 border border-[#EBD5C1] bg-[#FFFDFB] transition-all text-center hover:border-dashed hover:border-[#00298e] focus:outline-none focus:ring-2 focus:ring-[#00298e]/20"
 >
   <div className="mb-2 text-[#521000]/60">
     <svg className="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
@@ -2185,7 +2185,7 @@ Use case preset card for calculators.
   text-align: center;
   cursor: pointer;
   transition: all 0.15s ease;
-" onmouseover="this.style.borderStyle='dashed'; this.style.borderColor='#FF4801';" onmouseout="this.style.borderStyle='solid'; this.style.borderColor='#EBD5C1';">
+" onmouseover="this.style.borderStyle='dashed'; this.style.borderColor='#00298e';" onmouseout="this.style.borderStyle='solid'; this.style.borderColor='#EBD5C1';">
   <div style="margin-bottom: 8px; color: rgba(82,16,0,0.6);">
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
       <path stroke-linecap="round" stroke-linejoin="round" d="M9.75 3.104v5.714a2.25 2.25 0 01-.659 1.591L5 14.5M9.75 3.104c-.251.023-.501.05-.75.082m.75-.082a24.301 24.301 0 014.5 0m0 0v5.714c0 .597.237 1.17.659 1.591L19.8 15.3M14.25 3.104c.251.023.501.05.75.082M19.8 15.3l-1.57.393A9.065 9.065 0 0112 15a9.065 9.065 0 00-6.23.693L5 14.5m14.8.8l1.402 1.402c1.232 1.232.65 3.318-1.067 3.611A48.309 48.309 0 0112 21c-2.773 0-5.491-.235-8.135-.687-1.718-.293-2.3-2.379-1.067-3.61L5 14.5" />
@@ -2213,7 +2213,7 @@ Testimonial card with quote, avatar, and attribution.
   <div className="absolute -bottom-1 -right-1 w-2 h-2 border border-[#EBD5C1] rounded-[1.5px] bg-[#FFFBF5]" />
   
   {/* Quote icon */}
-  <svg className="w-8 h-8 text-[#FF4801]/20 mb-4" fill="currentColor" viewBox="0 0 24 24">
+  <svg className="w-8 h-8 text-[#00298e]/20 mb-4" fill="currentColor" viewBox="0 0 24 24">
     <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
   </svg>
   
@@ -2222,8 +2222,8 @@ Testimonial card with quote, avatar, and attribution.
   </blockquote>
   
   <div className="flex items-center gap-3">
-    <div className="w-10 h-10 rounded-full bg-[#FF4801]/10 flex items-center justify-center">
-      <span className="text-sm font-medium text-[#FF4801]">JD</span>
+    <div className="w-10 h-10 rounded-full bg-[#00298e]/10 flex items-center justify-center">
+      <span className="text-sm font-medium text-[#00298e]">JD</span>
     </div>
     <div>
       <div className="text-sm font-medium text-[#521000]">Jane Doe</div>
@@ -2251,7 +2251,7 @@ Text input with label and optional error state.
   <input
     type="text"
     id="storage"
-    className="border border-[#EBD5C1] bg-[#FFFDFB] text-[#521000] text-sm rounded-lg p-3 text-right focus:border-[#FF4801] focus:ring-1 focus:ring-[#FF4801] outline-none transition-all duration-150"
+    className="border border-[#EBD5C1] bg-[#FFFDFB] text-[#521000] text-sm rounded-lg p-3 text-right focus:border-[#00298e] focus:ring-1 focus:ring-[#00298e] outline-none transition-all duration-150"
     placeholder="10"
     defaultValue="10"
   />
@@ -2290,7 +2290,7 @@ Text input with label and optional error state.
       outline: none;
       transition: all 0.15s ease;
     "
-    onfocus="this.style.borderColor='#FF4801'; this.style.boxShadow='0 0 0 1px #FF4801';"
+    onfocus="this.style.borderColor='#00298e'; this.style.boxShadow='0 0 0 1px #00298e';"
     onblur="this.style.borderColor='#EBD5C1'; this.style.boxShadow='none';"
   />
 </div>
@@ -2313,13 +2313,13 @@ Input with unit selector dropdown (e.g., for pricing calculators or quantity inp
     <input
       id="data_stored"
       type="text"
-      className="flex-1 border border-[#EBD5C1] bg-[#FFFDFB] text-[#521000] text-sm rounded-lg p-3 text-right focus:border-[#FF4801] focus:ring-1 focus:ring-[#FF4801] outline-none"
+      className="flex-1 border border-[#EBD5C1] bg-[#FFFDFB] text-[#521000] text-sm rounded-lg p-3 text-right focus:border-[#00298e] focus:ring-1 focus:ring-[#00298e] outline-none"
       defaultValue="10"
     />
     <div className="relative ml-2">
       <select
         aria-label="Storage unit"
-        className="appearance-none pl-3 pr-8 py-3 text-sm text-[#521000] bg-[#FEF7ED] border border-[#EBD5C1] rounded-lg cursor-pointer focus:border-[#FF4801] focus:ring-1 focus:ring-[#FF4801] outline-none"
+        className="appearance-none pl-3 pr-8 py-3 text-sm text-[#521000] bg-[#FEF7ED] border border-[#EBD5C1] rounded-lg cursor-pointer focus:border-[#00298e] focus:ring-1 focus:ring-[#00298e] outline-none"
         defaultValue="TB"
       >
         <option value="GB">GB</option>
@@ -2423,18 +2423,18 @@ function RangeSlider() {
             [&::-webkit-slider-thumb]:h-5
             [&::-webkit-slider-thumb]:bg-white
             [&::-webkit-slider-thumb]:border-2
-            [&::-webkit-slider-thumb]:border-[#FF4801]
+            [&::-webkit-slider-thumb]:border-[#00298e]
             [&::-webkit-slider-thumb]:rounded-full
             [&::-webkit-slider-thumb]:shadow-md
             [&::-webkit-slider-thumb]:cursor-grab
             [&::-webkit-slider-thumb]:active:cursor-grabbing"
           style={{
-            background: `linear-gradient(to right, #FF4801 0%, #FF4801 ${(value / 500) * 100}%, #EBD5C1 ${(value / 500) * 100}%, #EBD5C1 100%)`
+            background: `linear-gradient(to right, #00298e 0%, #00298e ${(value / 500) * 100}%, #EBD5C1 ${(value / 500) * 100}%, #EBD5C1 100%)`
           }}
         />
         {/* Floating badge */}
         <div 
-          className="absolute -top-1 text-xs font-medium text-[#FF4801] bg-[#FF4801]/10 px-2 py-1 rounded-full whitespace-nowrap"
+          className="absolute -top-1 text-xs font-medium text-[#00298e] bg-[#00298e]/10 px-2 py-1 rounded-full whitespace-nowrap"
           style={{ left: `calc(${(value / 500) * 100}% - 20px)` }}
         >
           {value}%
@@ -2477,7 +2477,7 @@ function RangeSlider() {
         border-radius: 9999px;
         appearance: none;
         cursor: pointer;
-        background: linear-gradient(to right, #FF4801 15%, #EBD5C1 15%);
+        background: linear-gradient(to right, #00298e 15%, #EBD5C1 15%);
       "
       oninput="updateSlider(this)"
     />
@@ -2488,8 +2488,8 @@ function RangeSlider() {
       font-family: 'Inter', sans-serif;
       font-size: 12px;
       font-weight: 500;
-      color: #FF4801;
-      background: rgba(255,72,1,0.1);
+      color: #00298e;
+      background: rgba(0,41,142,0.1);
       padding: 4px 8px;
       border-radius: 9999px;
       white-space: nowrap;
@@ -2505,7 +2505,7 @@ function RangeSlider() {
 function updateSlider(input) {
   const value = input.value;
   const percent = (value / 500) * 100;
-  input.style.background = `linear-gradient(to right, #FF4801 ${percent}%, #EBD5C1 ${percent}%)`;
+  input.style.background = `linear-gradient(to right, #00298e ${percent}%, #EBD5C1 ${percent}%)`;
   const badge = document.getElementById('slider-badge');
   badge.textContent = value + '%';
   badge.style.left = `calc(${percent}% - 20px)`;
@@ -2518,7 +2518,7 @@ input[type="range"]::-webkit-slider-thumb {
   width: 20px;
   height: 20px;
   background: white;
-  border: 2px solid #FF4801;
+  border: 2px solid #00298e;
   border-radius: 50%;
   box-shadow: 0 2px 4px rgba(0,0,0,0.1);
   cursor: grab;
@@ -2548,7 +2548,7 @@ function Toggle({ enabled, onChange, label }) {
           onChange={(e) => onChange(e.target.checked)}
           className="sr-only peer"
         />
-        <div className="w-11 h-6 bg-[#EBD5C1] peer-focus:ring-2 peer-focus:ring-[#FF4801]/20 rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-[#EBD5C1] after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-[#FF4801]"></div>
+        <div className="w-11 h-6 bg-[#EBD5C1] peer-focus:ring-2 peer-focus:ring-[#00298e]/20 rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-[#EBD5C1] after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-[#00298e]"></div>
       </div>
       {label && <span className="ml-3 text-sm font-medium text-[#521000]">{label}</span>}
     </label>
@@ -2591,7 +2591,7 @@ function updateToggle(input) {
   const track = document.getElementById('toggle-track');
   const thumb = document.getElementById('toggle-thumb');
   if (input.checked) {
-    track.style.background = '#FF4801';
+    track.style.background = '#00298e';
     thumb.style.transform = 'translateX(20px)';
   } else {
     track.style.background = '#EBD5C1';
@@ -2620,7 +2620,7 @@ function ToggleGroup({ options, value, onChange }) {
           onClick={() => onChange(option.value)}
           className={`px-4 py-2 text-sm font-medium transition-all ${
             value === option.value
-              ? 'bg-[#FF4801] text-white hover:opacity-95'
+              ? 'bg-[#00298e] text-white hover:opacity-95'
               : 'bg-[#FFFDFB] text-[#521000] hover:bg-[#FEF7ED]'
           }`}
         >
@@ -2651,7 +2651,7 @@ function ToggleGroup({ options, value, onChange }) {
     font-family: 'Inter', sans-serif;
     font-size: 14px;
     font-weight: 500;
-    background: #FF4801;
+    background: #00298e;
     color: white;
     border: none;
     cursor: pointer;
@@ -2676,12 +2676,12 @@ function selectPeriod(period) {
   const yearBtn = document.getElementById('btn-year');
   
   if (period === 'month') {
-    monthBtn.style.background = '#FF4801';
+    monthBtn.style.background = '#00298e';
     monthBtn.style.color = 'white';
     yearBtn.style.background = '#FFFDFB';
     yearBtn.style.color = '#521000';
   } else {
-    yearBtn.style.background = '#FF4801';
+    yearBtn.style.background = '#00298e';
     yearBtn.style.color = 'white';
     monthBtn.style.background = '#FFFDFB';
     monthBtn.style.color = '#521000';
@@ -2742,7 +2742,7 @@ Custom styled select dropdown.
 ```jsx
 <div className="relative">
   <select
-    className="appearance-none w-full pl-4 pr-10 py-3 text-sm text-[#521000] bg-[#FFFDFB] border border-[#EBD5C1] rounded-lg cursor-pointer focus:border-[#FF4801] focus:ring-1 focus:ring-[#FF4801] outline-none"
+    className="appearance-none w-full pl-4 pr-10 py-3 text-sm text-[#521000] bg-[#FFFDFB] border border-[#EBD5C1] rounded-lg cursor-pointer focus:border-[#00298e] focus:ring-1 focus:ring-[#00298e] outline-none"
     defaultValue="us-east"
   >
     <option value="us-east">US East (N. Virginia)</option>
@@ -2819,7 +2819,7 @@ Pricing details table for showing tiered or itemized costs.
     <h2 className="font-medium text-lg text-[#521000] mb-2">Pricing Details</h2>
     <p className="text-sm text-[#521000]/60">
       Pricing is based on actual usage. Pay only for what you consume — no commitments, no per-seat fees.
-      <a className="underline text-[#FF4801] hover:text-[#FF4801]/80 transition-colors ml-1" href="#">
+      <a className="underline text-[#00298e] hover:text-[#00298e]/80 transition-colors ml-1" href="#">
         View pricing documentation
       </a>
     </p>
@@ -2889,13 +2889,13 @@ Main site header with logo, navigation links, and CTAs.
     <div className="flex items-center gap-2 sm:gap-3">
       <a
         href="/docs"
-        className="hidden sm:block border border-[#EBD5C1] bg-[#FFFBF5] text-[#FF4801] hover:text-[#521000] hover:border-dashed font-medium px-4 sm:px-6 py-2 sm:py-3 rounded-full transition-all text-center text-sm"
+        className="hidden sm:block border border-[#EBD5C1] bg-[#FFFBF5] text-[#00298e] hover:text-[#521000] hover:border-dashed font-medium px-4 sm:px-6 py-2 sm:py-3 rounded-full transition-all text-center text-sm"
       >
         View docs
       </a>
       <a
         href="/signup"
-        className="bg-[#FF4801] border border-transparent hover:border-dashed hover:border-white/50 hover:opacity-95 text-white font-medium px-4 sm:px-6 py-2 sm:py-3 rounded-full transition-all text-center text-sm"
+        className="bg-[#00298e] border border-transparent hover:border-dashed hover:border-white/50 hover:opacity-95 text-white font-medium px-4 sm:px-6 py-2 sm:py-3 rounded-full transition-all text-center text-sm"
       >
         Get started
       </a>
@@ -2937,7 +2937,7 @@ Main site header with logo, navigation links, and CTAs.
         display: inline-block;
         border: 1px solid #EBD5C1;
         background: #FFFBF5;
-        color: #FF4801;
+        color: #00298e;
         font-family: 'Inter', sans-serif;
         font-weight: 500;
         font-size: 14px;
@@ -2949,7 +2949,7 @@ Main site header with logo, navigation links, and CTAs.
       ">View docs</a>
       <a href="/signup" style="
         display: inline-block;
-        background: #FF4801;
+        background: #00298e;
         color: white;
         font-family: 'Inter', sans-serif;
         font-weight: 500;
@@ -3028,7 +3028,7 @@ Hero section with accent background for product pages.
 ### React + Tailwind
 
 ```jsx
-<section className="bg-[#FF4801] relative overflow-hidden min-h-[400px] flex items-center">
+<section className="bg-[#00298e] relative overflow-hidden min-h-[400px] flex items-center">
   <div className="max-w-5xl mx-auto px-6 sm:px-8 py-16 relative z-10">
     <h1 className="font-medium text-3xl sm:text-4xl lg:text-5xl text-white mb-4" style={{ letterSpacing: '-0.02em' }}>
       Build full-stack applications
@@ -3039,7 +3039,7 @@ Hero section with accent background for product pages.
       Deploy globally distributed code instantly. Exceptional performance, reliability, and scale — without the ops overhead.
     </p>
     <div className="flex flex-wrap gap-3">
-      <a href="/signup" className="inline-flex items-center justify-center px-6 py-3 rounded-full font-medium bg-white text-[#FF4801] transition-all hover:opacity-95">
+      <a href="/signup" className="inline-flex items-center justify-center px-6 py-3 rounded-full font-medium bg-white text-[#00298e] transition-all hover:opacity-95">
         Start building
       </a>
       <a href="/docs" className="inline-flex items-center justify-center px-6 py-3 rounded-full font-medium bg-transparent text-white border border-white/50 transition-all hover:bg-white/10">
@@ -3068,7 +3068,7 @@ Progress bar with label and percentage.
   </div>
   <div className="h-3 bg-[#EBD5C1]/30 rounded-full overflow-hidden">
     <div 
-      className="h-full bg-[#FF4801] rounded-full transition-all duration-500 ease-out"
+      className="h-full bg-[#00298e] rounded-full transition-all duration-500 ease-out"
       style={{ width: '75%' }}
     />
   </div>
@@ -3084,7 +3084,7 @@ Inline metric badge for highlighting values.
 ### React + Tailwind
 
 ```jsx
-<span className="inline-flex items-center gap-1 px-2 py-1 rounded-full text-xs font-medium bg-[#FF4801]/10 text-[#FF4801]">
+<span className="inline-flex items-center gap-1 px-2 py-1 rounded-full text-xs font-medium bg-[#00298e]/10 text-[#00298e]">
   <svg className="w-3 h-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
     <path strokeLinecap="round" strokeLinejoin="round" d="M2.25 18L9 11.25l4.306 4.307a11.95 11.95 0 015.814-5.519l2.74-1.22m0 0l-5.94-2.28m5.94 2.28l-2.28 5.941" />
   </svg>

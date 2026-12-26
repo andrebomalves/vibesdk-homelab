@@ -56,7 +56,7 @@ export function RecoveryCodesDisplay({
 
 	const title = (
 		<div className="flex items-center gap-2">
-			{showWarning && <AlertTriangle className="h-5 w-5 text-amber-500" />}
+			{showWarning && <AlertTriangle className="h-5 w-5 text-blue-500" />}
 			<span>Recovery Codes</span>
 		</div>
 	);
@@ -142,7 +142,7 @@ export function RecoveryCodesDisplay({
 			<div className="space-y-4">
 				<div className="space-y-1">
 					<div className="flex items-center gap-2 text-base font-semibold">
-						{showWarning && <AlertTriangle className="h-5 w-5 text-amber-500" />}
+						{showWarning && <AlertTriangle className="h-5 w-5 text-blue-500" />}
 						Recovery Codes
 					</div>
 					{description}

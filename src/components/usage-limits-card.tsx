@@ -197,7 +197,7 @@ export function UsageLimitsCard({
 													isExceeded &&
 														'text-red-600',
 													isWarning &&
-														'text-amber-600',
+														'text-blue-600',
 												)}
 											>
 												{formatValue(
@@ -219,7 +219,7 @@ export function UsageLimitsCard({
 										className={cn(
 											'h-2',
 											isExceeded && '[&>div]:bg-red-500',
-											isWarning && '[&>div]:bg-amber-500',
+											isWarning && '[&>div]:bg-blue-500',
 										)}
 									/>
 
@@ -258,9 +258,9 @@ export function UsageLimitsCard({
 								)}
 
 								{isWarning && !isExceeded && (
-									<Alert className="bg-amber-500/10 border-amber-500/20">
-										<TrendingUp className="h-4 w-4 text-amber-600" />
-										<AlertDescription className="text-amber-700 dark:text-amber-400">
+									<Alert className="bg-blue-500/10 border-blue-500/20">
+										<TrendingUp className="h-4 w-4 text-blue-600" />
+										<AlertDescription className="text-blue-700 dark:text-blue-400">
 											<p className="font-medium mb-1">
 												Approaching Limit
 											</p>

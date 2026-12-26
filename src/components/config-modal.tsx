@@ -343,7 +343,7 @@ export function ConfigModal({
 
                 {/* Model Status Messages */}
                 {selectedModelInfo.requiresBYOK && (
-                  <div className="flex items-center gap-2 text-sm text-amber-600 bg-amber-50 dark:bg-amber-950/20 px-3 py-2 rounded-md border border-amber-200 dark:border-amber-800">
+                  <div className="flex items-center gap-2 text-sm text-blue-600 bg-blue-50 dark:bg-blue-950/20 px-3 py-2 rounded-md border border-blue-200 dark:border-blue-800">
                     <Key className="h-4 w-4" />
                     <span>API key needed for {selectedModelInfo.provider}</span>
                   </div>

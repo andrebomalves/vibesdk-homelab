@@ -103,7 +103,7 @@ export function Terminal({
 			case 'error':
 				return 'text-red-600 dark:text-red-400';
 			case 'warn':
-				return 'text-amber-600 dark:text-yellow-400';
+				return 'text-blue-600 dark:text-yellow-400';
 			case 'info':
 				return 'text-blue-600 dark:text-blue-400';
 			case 'debug':
@@ -175,7 +175,7 @@ export function Terminal({
 												<span className="text-red-500 dark:text-red-400 mr-1">🚫</span>
 											)}
 											{log.type === 'warn' && (
-												<span className="text-amber-500 dark:text-yellow-400 mr-1">⚠️</span>
+												<span className="text-blue-500 dark:text-yellow-400 mr-1">⚠️</span>
 											)}
 											{log.type === 'info' && (
 												<span className="text-blue-500 dark:text-blue-400 mr-1">ℹ️</span>

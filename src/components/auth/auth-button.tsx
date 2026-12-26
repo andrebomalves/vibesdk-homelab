@@ -53,7 +53,7 @@ export function AuthButton({ className, display = 'icon' }: AuthButtonProps) {
 	const limitsDetailText = getLimitsDetailText(usageLimits);
 	const limitsStatusClassName = cn(
 		'text-kumo-subtle',
-		usageLimits.needsConfiguration && 'text-amber-500',
+		usageLimits.needsConfiguration && 'text-blue-500',
 		usageLimits.isExhausted && !usageLimits.hasUserToken && 'text-red-500',
 	);
 

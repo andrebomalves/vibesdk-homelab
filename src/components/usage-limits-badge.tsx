@@ -184,7 +184,7 @@ export function UsageLimitsBadge({ onConnect }: UsageLimitsBadgeProps) {
 					{loading ? (
 						<span className="hidden sm:inline text-muted-foreground">Loading...</span>
 					) : needsConfiguration ? (
-						<span className="hidden sm:inline font-medium text-amber-500">Configure AI Gateway</span>
+						<span className="hidden sm:inline font-medium text-blue-500">Configure AI Gateway</span>
 					) : showCredits ? (
 						<span className="hidden sm:inline font-medium">{creditsText}</span>
 					) : (

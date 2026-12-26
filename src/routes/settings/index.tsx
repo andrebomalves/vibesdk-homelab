@@ -346,8 +346,8 @@ export default function SettingsPage() {
 														/>
 													</div>
 
-													<div className="rounded-lg bg-amber-50 dark:bg-amber-950 border border-amber-200 dark:border-amber-800 p-3">
-														<p className="text-sm text-amber-800 dark:text-amber-200">
+													<div className="rounded-lg bg-blue-50 dark:bg-blue-950 border border-blue-200 dark:border-blue-800 p-3">
+														<p className="text-sm text-blue-800 dark:text-blue-200">
 															<strong>
 																Important:
 															</strong>{' '}

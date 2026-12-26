@@ -71,6 +71,7 @@
 		--build-chat-colors-danger: #950000cc;
 		--build-chat-colors-brand-primary: #00298e;
 		--build-chat-colors-brand-light: #466ab5;
+		--text-color-kumo-brand: var(--color-brand);
 		--build-chat-colors-text-inverted: #ffffff;
 		--build-chat-colors-text-primary: #0a0a0a;
 		--build-chat-colors-text-secondary: #171717;
@@ -91,6 +92,7 @@
 		--build-chat-colors-border-tertiary: #454746;
 		--build-chat-colors-brand-primary: #00298e;
 		--build-chat-colors-brand-light: #466ab5;
+		--text-color-kumo-brand: var(--color-brand);
 		--build-chat-colors-text-inverted: #000000;
 		--build-chat-colors-text-primary: #ffffff;
 		--build-chat-colors-text-secondary: #cdcaca;

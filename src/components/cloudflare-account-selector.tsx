@@ -281,7 +281,7 @@ export function CloudflareAccountSelector() {
 						</div>
 					)}
 					{!isConnected && (
-						<div className="flex items-center gap-1.5 text-xs text-amber-600 dark:text-amber-400">
+						<div className="flex items-center gap-1.5 text-xs text-blue-600 dark:text-blue-400">
 							<span className="h-lh flex items-center">
 								<AlertCircle className="size-3.5" />
 							</span>
@@ -414,7 +414,7 @@ export function CloudflareAccountSelector() {
 								</p>
 							)}
 							{availableGateways.length === 0 && selectedAccountId && (
-								<p className="text-sm text-amber-600">
+								<p className="text-sm text-blue-600">
 									No gateways available for this account. Please create one in your Cloudflare dashboard.
 								</p>
 							)}

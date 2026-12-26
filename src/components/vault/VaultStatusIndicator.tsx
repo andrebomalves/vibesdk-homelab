@@ -68,7 +68,7 @@ export function VaultStatusIndicator() {
 							variant="ghost"
 							size="icon"
 							onClick={() => setShowUnlock(true)}
-							className="text-amber-500 hover:text-amber-600"
+							className="text-blue-500 hover:text-blue-600"
 						>
 							<Lock className="h-4 w-4" />
 						</Button>

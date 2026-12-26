@@ -48,7 +48,7 @@ export function PreviewCompatBanner({ previewUrl }: PreviewCompatBannerProps) {
 
 	return (
 		<Alert className="rounded-none border-x-0 border-t-0 flex items-center gap-3">
-			<TriangleAlert className="text-amber-500" />
+			<TriangleAlert className="text-blue-500" />
 			<AlertDescription className="flex-1">
 				Preview may not fully load in Safari due to preview being served from a
 				different domain.

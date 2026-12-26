@@ -10,7 +10,6 @@ import { Button, DropdownMenu, LayerCard } from '@cloudflare/kumo';
 import { Switch } from '@/components/ui/switch';
 import { toast } from 'sonner';
 import { apiClient } from '@/lib/api-client';
-import { CloudflareLogo } from '@cloudflare/kumo';
 import {
 	Loader2,
 	CheckCircle2,
@@ -250,7 +249,7 @@ export function CloudflareAccountSelector() {
 						</p>
 						<div>
 							<Button onClick={handleReconnect} variant="secondary" className="gap-2">
-								<CloudflareLogo variant="glyph" className="size-4" />
+								<CloudflareLogoThemed className="size-4" />
 								Connect Cloudflare
 							</Button>
 						</div>
@@ -343,7 +342,7 @@ export function CloudflareAccountSelector() {
 						</p>
 						<div>
 							<Button onClick={handleReconnect} variant="secondary" className="gap-2">
-								<CloudflareLogo variant="glyph" className="size-4" />
+								<CloudflareLogoThemed className="size-4" />
 								Connect Cloudflare
 							</Button>
 						</div>

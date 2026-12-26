@@ -262,11 +262,11 @@ export default function Home() {
 						>
 							<div
 								className="flex items-start gap-2 px-4 py-3 rounded-xl bg-bg-4/50 dark:bg-bg-2/50 shadow-sm"
-								style={{ borderColor: 'rgba(255, 61, 0, 0.2)' }}
+								style={{ borderColor: 'rgba(0, 41, 142, 0.2)' }}
 							>
 								<InfoIcon
 									className="size-4 flex-shrink-0 mt-0.5"
-									style={{ color: '#ff3d00' }}
+									style={{ color: '#00298e' }}
 								/>
 								<p className="text-xs text-kumo-subtle leading-relaxed">
 									<span className="font-medium text-text-secondary">

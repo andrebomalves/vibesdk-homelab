@@ -78,7 +78,7 @@
 		--build-chat-colors-text-tertiary: #21212199;
 	}
 
-	[data-mode='dark'] {
+	:root[data-mode='dark'] {
 		--destructive: #ef4444; /* Error red */
 		--border: #393939; /* Primary border color */
 		--input: #292929; /* Input background */
